@@ -1,0 +1,16 @@
+{
+  "name": "Himanshu Pal Portfolio",
+  "short_name": "Himanshu Pal",
+  "description": "AI Engineer, Cybersecurity Specialist, Full Stack Developer, and Freelancer portfolio.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#05070a",
+  "theme_color": "#05070a",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}

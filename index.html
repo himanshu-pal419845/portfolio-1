@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Himanshu Pal | AI Engineer, Cybersecurity Specialist, Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Himanshu Pal, an AI Engineer, Cybersecurity Specialist, Full Stack Developer, and freelancer from Ghaziabad, India.">
+    <meta name="keywords" content="Himanshu Pal, AI Engineer, Cybersecurity Specialist, Full Stack Developer, Freelancer, Generative AI, LLMs, Python, Azure">
+    <meta name="author" content="Himanshu Pal">
+    <meta name="theme-color" content="#05070a">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Himanshu Pal | AI Engineer Portfolio">
+    <meta property="og:description" content="Secure AI, cybersecurity, and full stack development portfolio by Himanshu Pal.">
+    <meta property="og:image" content="assets/hero-ai-command-deck.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Himanshu Pal | AI Engineer Portfolio">
+    <meta name="twitter:description" content="Secure AI, cybersecurity, and full stack development portfolio by Himanshu Pal.">
+    <meta name="twitter:image" content="assets/hero-ai-command-deck.png">
+    <link rel="preload" as="image" href="assets/hero-ai-command-deck.png" fetchpriority="high">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body data-theme="dark">
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></symbol>
+      <symbol id="icon-sun" viewBox="0 0 24 24"><path d="M12 4V2m0 20v-2M4 12H2m20 0h-2M5.64 5.64 4.22 4.22m15.56 15.56-1.42-1.42m0-12.72 1.42-1.42M4.22 19.78l1.42-1.42"></path><circle cx="12" cy="12" r="4"></circle></symbol>
+      <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5 7 7 0 1 0 20.5 14.5Z"></path></symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M4 6h16v12H4z"></path><path d="m4 7 8 6 8-6"></path></symbol>
+      <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v11"></path><path d="m7 9 5 5 5-5"></path><path d="M5 19h14"></path></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></symbol>
+      <symbol id="icon-external" viewBox="0 0 24 24"><path d="M14 5h5v5"></path><path d="M10 14 19 5"></path><path d="M19 14v5H5V5h5"></path></symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3.2-.4 6.6-1.6 6.6-7A5.4 5.4 0 0 0 20 4.1 5 5 0 0 0 19.9 1S18.6.6 16 2.5a13.4 13.4 0 0 0-7 0C6.4.6 5.1 1 5.1 1A5 5 0 0 0 5 4.1a5.4 5.4 0 0 0-1.6 3.8c0 5.4 3.4 6.6 6.6 7a3.4 3.4 0 0 0-1 2.6V22"></path></symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"></path><path d="M2 9h4v12H2z"></path><circle cx="4" cy="4" r="2"></circle></symbol>
+      <symbol id="icon-x" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20"></path></symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6z"></path><path d="m9 12 2 2 4-5"></path></symbol>
+      <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"></path></symbol>
+      <symbol id="icon-bot" viewBox="0 0 24 24"><path d="M12 6V3"></path><rect x="5" y="7" width="14" height="12" rx="2"></rect><path d="M8 12h.01M16 12h.01M9 16h6"></path></symbol>
+      <symbol id="icon-cloud" viewBox="0 0 24 24"><path d="M17.5 18H7a5 5 0 1 1 1.2-9.8A6 6 0 0 1 20 11.5 3.5 3.5 0 0 1 17.5 18Z"></path></symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.4-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"></path></symbol>
+      <symbol id="icon-map" viewBox="0 0 24 24"><path d="M12 21s7-4.5 7-11a7 7 0 0 0-14 0c0 6.5 7 11 7 11Z"></path><circle cx="12" cy="10" r="2"></circle></symbol>
+      <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></symbol>
+      <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol>
+      <symbol id="icon-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 7v5l-4 2v-7z"></path></symbol>
+      <symbol id="icon-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"></path></symbol>
+      <symbol id="icon-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"></path><path d="M22 2 11 13"></path></symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Loading portfolio">
+      <div class="loader-track" aria-hidden="true">
+        <span>AI Engineer</span>
+        <span>Cybersecurity Specialist</span>
+        <span>Full Stack Developer</span>
+        <span>Freelancer</span>
+        <span>Generative AI Learner</span>
+      </div>
+      <div class="loader-pill">
+        <span>Initializing</span>
+        <span id="loaderPercent">0%</span>
+        <i id="loaderFill"></i>
+      </div>
+    </div>
+
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#home" aria-label="Himanshu Pal home">
+        <span class="brand-mark">HP</span>
+        <span class="brand-name">HimanshuPal</span>
+      </a>
+      <a class="header-mail" href="mailto:himanshupal19845@gmail.com">himanshupal19845@gmail.com</a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <button class="icon-button nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg><use href="#icon-menu"></use></svg>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#github">GitHub</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Switch to light mode">
+          <svg class="sun"><use href="#icon-sun"></use></svg>
+          <svg class="moon"><use href="#icon-moon"></use></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-dark" id="home" aria-labelledby="heroTitle">
+        <canvas class="particle-canvas" id="particleCanvas" aria-hidden="true"></canvas>
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-socials" aria-label="Social links">
+          <a href="https://github.com/himanshu-pal419845" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <svg><use href="#icon-github"></use></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/himanshu-pal-22403339b/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <svg><use href="#icon-linkedin"></use></svg>
+          </a>
+          <a href="https://x.com/Skyparcyber" target="_blank" rel="noreferrer" aria-label="X">
+            <svg><use href="#icon-x"></use></svg>
+          </a>
+          <a href="mailto:himanshupal19845@gmail.com" aria-label="Email Himanshu">
+            <svg><use href="#icon-mail"></use></svg>
+          </a>
+        </div>
+
+        <div class="hero-copy hero-intro reveal">
+          <p class="eyebrow">Hello! I'm</p>
+          <h1 id="heroTitle">Himanshu <span>Pal</span></h1>
+          <p class="hero-description">
+            A 17-year-old AI Engineer, Cybersecurity Enthusiast, Full Stack Developer,
+            and Freelancer from Ghaziabad, India.
+          </p>
+          <dl class="hero-stats" aria-label="Portfolio highlights">
+            <div>
+              <dt>17</dt>
+              <dd>Age</dd>
+            </div>
+            <div>
+              <dt>10</dt>
+              <dd>Services</dd>
+            </div>
+            <div>
+              <dt>5</dt>
+              <dd>Showcase projects</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-stage reveal" data-parallax>
+          <img class="hero-backdrop" src="assets/hero-ai-command-deck.png" width="1680" height="945" alt="" aria-hidden="true">
+          <img class="hero-avatar hero-profile-photo" src="assets/himanshu-profile.jpeg" width="640" height="1536" alt="Portrait image of Himanshu Pal">
+          <div class="signal-card signal-card-top">
+            <span>Threat lens</span>
+            <strong>Active</strong>
+          </div>
+          <div class="signal-card signal-card-bottom">
+            <span>LLM learning</span>
+            <strong>In progress</strong>
+          </div>
+          <div class="orbital-label">Secure AI systems</div>
+        </div>
+
+        <div class="hero-role reveal">
+          <p>An</p>
+          <div class="role-reader" aria-live="polite">
+            <strong id="typedRole">AI Engineer</strong>
+            <i aria-hidden="true"></i>
+          </div>
+          <h2>Full-stack developer</h2>
+          <p class="hero-description">
+            I create modern web applications with a focus on performance, security,
+            exceptional user experience, and intelligent automation.
+          </p>
+          <div class="hero-actions" aria-label="Hero actions">
+            <a class="button button-primary" href="#contact">
+              <svg><use href="#icon-send"></use></svg>
+              Hire Me
+            </a>
+            <a class="button button-ghost" href="#contact">
+              <svg><use href="#icon-mail"></use></svg>
+              Contact Me
+            </a>
+            <a class="button button-ghost" href="assets/Himanshu-Pal-Resume.txt" download>
+              <svg><use href="#icon-download"></use></svg>
+              Download Resume
+            </a>
+            <a class="button button-line" href="#projects">
+              <svg><use href="#icon-arrow"></use></svg>
+              View Projects
+            </a>
+          </div>
+        </div>
+
+        <a class="resume-tab" href="assets/Himanshu-Pal-Resume.txt" download>
+          Resume
+          <svg><use href="#icon-download"></use></svg>
+        </a>
+        <a class="scroll-cue" href="#about" aria-label="Scroll to about section">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="aboutTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">About</p>
+          <h2 id="aboutTitle">Building software where intelligence and security meet.</h2>
+        </div>
+        <div class="about-layout">
+          <article class="about-panel reveal">
+            <p>
+              I am an AI Engineer, Cybersecurity Enthusiast, and Full Stack Developer
+              passionate about building secure digital solutions. I care about performance,
+              strong user experience, and systems that can scale without becoming fragile.
+            </p>
+            <p>
+              My current learning path focuses on Large Language Models and Generative AI,
+              with the goal of creating smarter applications that solve practical problems
+              while protecting the people who use them.
+            </p>
+          </article>
+          <div class="about-facts reveal">
+            <div>
+              <span>Age</span>
+              <strong>17</strong>
+            </div>
+            <div>
+              <span>Location</span>
+              <strong>Ghaziabad, India</strong>
+            </div>
+            <div>
+              <span>Focus</span>
+              <strong>AI, Security, Full Stack</strong>
+            </div>
+            <div>
+              <span>Mode</span>
+              <strong>Freelance ready</strong>
+            </div>
+          </div>
+        </div>
+        <div class="principles">
+          <article class="principle-card reveal">
+            <svg><use href="#icon-bot"></use></svg>
+            <h3>Intelligent products</h3>
+            <p>AI features shaped around clear workflows, useful automation, and responsible deployment.</p>
+          </article>
+          <article class="principle-card reveal">
+            <svg><use href="#icon-shield"></use></svg>
+            <h3>Security-first thinking</h3>
+            <p>Threat-aware decisions from architecture to UI, with privacy and resilience in mind.</p>
+          </article>
+          <article class="principle-card reveal">
+            <svg><use href="#icon-code"></use></svg>
+            <h3>Full stack delivery</h3>
+            <p>Modern interfaces, APIs, automation, and deployment paths built for real users.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills section-dark" id="skills" aria-labelledby="skillsTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Skills</p>
+          <h2 id="skillsTitle">A compact stack for secure, AI-ready product work.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal" data-progress="82">
+            <div class="card-icon"><svg><use href="#icon-code"></use></svg></div>
+            <span>Programming</span>
+            <h3>Python</h3>
+            <div class="progress"><i></i></div>
+          </article>
+          <article class="skill-card reveal" data-progress="70">
+            <div class="card-icon"><svg><use href="#icon-code"></use></svg></div>
+            <span>Programming</span>
+            <h3>C</h3>
+            <div class="progress"><i></i></div>
+          </article>
+          <article class="skill-card reveal" data-progress="78">
+            <div class="card-icon"><svg><use href="#icon-github"></use></svg></div>
+            <span>Development</span>
+            <h3>Git and GitHub</h3>
+            <div class="progress"><i></i></div>
+          </article>
+          <article class="skill-card reveal" data-progress="76">
+            <div class="card-icon"><svg><use href="#icon-code"></use></svg></div>
+            <span>Development</span>
+            <h3>VS Code</h3>
+            <div class="progress"><i></i></div>
+          </article>
+          <article class="skill-card reveal" data-progress="74">
+            <div class="card-icon"><svg><use href="#icon-shield"></use></svg></div>
+            <span>Cybersecurity</span>
+            <h3>Kali Linux</h3>
+            <div class="progress"><i></i></div>
+          </article>
+          <article class="skill-card reveal" data-progress="84">
+            <div class="card-icon"><svg><use href="#icon-bot"></use></svg></div>
+            <span>Artificial Intelligence</span>
+            <h3>ChatGPT</h3>
+            <div class="progress"><i></i></div>
+          </article>
+          <article class="skill-card reveal" data-progress="68">
+            <div class="card-icon"><svg><use href="#icon-cloud"></use></svg></div>
+            <span>Cloud</span>
+            <h3>Microsoft Azure</h3>
+            <div class="progress"><i></i></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section services" id="services" aria-labelledby="servicesTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Services</p>
+          <h2 id="servicesTitle">Freelance services for ambitious digital builds.</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal"><svg><use href="#icon-bot"></use></svg><h3>AI Application Development</h3><p>Chat-driven tools, automation layers, and intelligent workflows.</p></article>
+          <article class="service-card reveal"><svg><use href="#icon-code"></use></svg><h3>Full Stack Web Development</h3><p>Responsive websites, dashboards, APIs, and production-ready interfaces.</p></article>
+          <article class="service-card reveal"><svg><use href="#icon-phone"></use></svg><h3>Mobile App Development</h3><p>Mobile-first experiences with clean flows and fast interactions.</p></article>
+          <article class="service-card reveal"><svg><use href="#icon-arrow"></use></svg><h3>UI/UX Design</h3><p>Sharp product screens designed for clarity, motion, and conversion.</p></article>
+          <article class="service-card reveal"><svg><use href="#icon-code"></use></svg><h3>Python Automation</h3><p>Scripts that remove repetitive work and connect everyday tools.</p></article>
+          <article class="service-card reveal"><svg><use href="#icon-shield"></use></svg><h3>Cybersecurity Solutions</h3><p>Security-aware reviews, dashboards, hardening plans, and learning labs.</p></article>
+          <article class="service-card reveal"><svg><use href="#icon-cloud"></use></svg><h3>API Development</h3><p>Clean service endpoints, integrations, and reliable data pipelines.</p></article>
+          <article class="service-card reveal"><svg><use href="#icon-bot"></use></svg><h3>AI Chatbots</h3><p>Helpful assistants for support, learning, lead capture, and internal ops.</p></article>
+          <article class="service-card reveal"><svg><use href="#icon-send"></use></svg><h3>Prompt Engineering</h3><p>Prompt systems, reusable workflows, and AI output tuning.</p></article>
+          <article class="service-card reveal"><svg><use href="#icon-cloud"></use></svg><h3>Cloud Deployment</h3><p>Deployments prepared for speed, observability, and smooth handoff.</p></article>
+        </div>
+      </section>
+
+      <section class="section projects section-dark" id="projects" aria-labelledby="projectsTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Projects</p>
+          <h2 id="projectsTitle">Prototype-ready ideas with a product-builder mindset.</h2>
+        </div>
+        <div class="project-toolbar reveal" aria-label="Project filters">
+          <svg><use href="#icon-filter"></use></svg>
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="ai">AI</button>
+          <button class="filter-button" type="button" data-filter="security">Security</button>
+          <button class="filter-button" type="button" data-filter="web">Web</button>
+          <button class="filter-button" type="button" data-filter="automation">Automation</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="ai web">
+            <img src="assets/project-ai-chatbot.svg" width="640" height="420" alt="AI chatbot project preview" loading="lazy">
+            <div class="project-body">
+              <span>AI / Web</span>
+              <h3>AI Chatbot</h3>
+              <p>A conversational assistant concept with prompt flows, secure forms, and useful fallback states.</p>
+              <div class="tags"><span>Python</span><span>LLMs</span><span>API</span></div>
+              <div class="project-actions">
+                <a href="https://github.com/himanshu-pal419845" target="_blank" rel="noreferrer"><svg><use href="#icon-github"></use></svg>GitHub</a>
+                <a href="#contact"><svg><use href="#icon-external"></use></svg>Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-category="security web">
+            <img src="assets/project-cyber-dashboard.svg" width="640" height="420" alt="Cybersecurity dashboard project preview" loading="lazy">
+            <div class="project-body">
+              <span>Security / Dashboard</span>
+              <h3>Cyber Security Dashboard</h3>
+              <p>A monitoring interface concept for alerts, risk posture, incident triage, and quick actions.</p>
+              <div class="tags"><span>Kali</span><span>Charts</span><span>Security</span></div>
+              <div class="project-actions">
+                <a href="https://github.com/himanshu-pal419845" target="_blank" rel="noreferrer"><svg><use href="#icon-github"></use></svg>GitHub</a>
+                <a href="#contact"><svg><use href="#icon-external"></use></svg>Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-category="web">
+            <img src="assets/project-portfolio.svg" width="640" height="420" alt="Portfolio website project preview" loading="lazy">
+            <div class="project-body">
+              <span>Web / UI</span>
+              <h3>Portfolio Website</h3>
+              <p>A high-performance personal site with smooth animations, responsive layout, and SEO basics.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <div class="project-actions">
+                <a href="https://github.com/himanshu-pal419845" target="_blank" rel="noreferrer"><svg><use href="#icon-github"></use></svg>GitHub</a>
+                <a href="#home"><svg><use href="#icon-external"></use></svg>Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-category="automation ai">
+            <img src="assets/project-automation.svg" width="640" height="420" alt="Python automation tool project preview" loading="lazy">
+            <div class="project-body">
+              <span>Automation / Python</span>
+              <h3>Python Automation Tool</h3>
+              <p>A script suite concept for repetitive tasks, data cleanup, and workflow triggers.</p>
+              <div class="tags"><span>Python</span><span>CLI</span><span>Files</span></div>
+              <div class="project-actions">
+                <a href="https://github.com/himanshu-pal419845" target="_blank" rel="noreferrer"><svg><use href="#icon-github"></use></svg>GitHub</a>
+                <a href="#contact"><svg><use href="#icon-external"></use></svg>Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-category="web automation">
+            <img src="assets/project-task-manager.svg" width="640" height="420" alt="Task manager project preview" loading="lazy">
+            <div class="project-body">
+              <span>Productivity / Web</span>
+              <h3>Task Manager</h3>
+              <p>A task app concept with clean prioritization, progress tracking, and fast keyboard-free actions.</p>
+              <div class="tags"><span>Frontend</span><span>Local data</span><span>UX</span></div>
+              <div class="project-actions">
+                <a href="https://github.com/himanshu-pal419845" target="_blank" rel="noreferrer"><svg><use href="#icon-github"></use></svg>GitHub</a>
+                <a href="#contact"><svg><use href="#icon-external"></use></svg>Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="experience" aria-labelledby="experienceTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Experience</p>
+          <h2 id="experienceTitle">A focused path across freelancing, AI, security, and full stack craft.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><span>Freelancer</span><h3>Client-ready product builds</h3><p>Creating websites, automations, and secure digital solutions for practical use cases.</p></article>
+          <article class="timeline-item reveal"><span>AI Engineer</span><h3>Applied intelligence</h3><p>Learning how to design useful AI workflows, prompt systems, and assistant experiences.</p></article>
+          <article class="timeline-item reveal"><span>Full Stack Developer</span><h3>Frontend to API thinking</h3><p>Building responsive interfaces and backend-ready structures with a clean delivery mindset.</p></article>
+          <article class="timeline-item reveal"><span>Cybersecurity Enthusiast</span><h3>Security foundations</h3><p>Exploring tooling, Linux environments, threat awareness, and defensive product decisions.</p></article>
+          <article class="timeline-item reveal"><span>Generative AI Learner</span><h3>LLMs and next-gen apps</h3><p>Studying Large Language Models to build smarter and more adaptive software.</p></article>
+        </div>
+      </section>
+
+      <section class="section education section-dark" id="education" aria-labelledby="educationTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Education</p>
+          <h2 id="educationTitle">Learning with a builder's bias.</h2>
+        </div>
+        <div class="education-grid">
+          <article class="education-card reveal"><span>Student</span><h3>Current academic journey</h3><p>Balancing formal learning with practical software experiments and portfolio projects.</p></article>
+          <article class="education-card reveal"><span>AI Engineering</span><h3>Applied AI systems</h3><p>Studying AI concepts, ChatGPT workflows, and useful product applications.</p></article>
+          <article class="education-card reveal"><span>Cybersecurity</span><h3>Secure digital practice</h3><p>Learning security fundamentals, Kali Linux, and safer engineering habits.</p></article>
+          <article class="education-card reveal"><span>Full Stack</span><h3>Modern development</h3><p>Practicing web foundations, APIs, deployment thinking, and user-centered design.</p></article>
+          <article class="education-card reveal"><span>LLMs</span><h3>Generative AI</h3><p>Exploring model behavior, prompt design, and intelligent app patterns.</p></article>
+        </div>
+      </section>
+
+      <section class="section certificates" id="certificates" aria-labelledby="certificatesTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Certificates</p>
+          <h2 id="certificatesTitle">Credentials and learning milestones.</h2>
+        </div>
+        <div class="certificate-grid">
+          <article class="certificate-card reveal"><svg><use href="#icon-cloud"></use></svg><h3>Microsoft Azure</h3><a href="#contact">View Certificate</a></article>
+          <article class="certificate-card reveal"><svg><use href="#icon-code"></use></svg><h3>Python</h3><a href="#contact">View Certificate</a></article>
+          <article class="certificate-card reveal"><svg><use href="#icon-shield"></use></svg><h3>Cybersecurity</h3><a href="#contact">View Certificate</a></article>
+          <article class="certificate-card reveal"><svg><use href="#icon-github"></use></svg><h3>Git and GitHub</h3><a href="#contact">View Certificate</a></article>
+          <article class="certificate-card reveal"><svg><use href="#icon-bot"></use></svg><h3>Artificial Intelligence</h3><a href="#contact">View Certificate</a></article>
+        </div>
+      </section>
+
+      <section class="section github-section section-dark" id="github" aria-labelledby="githubTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">GitHub</p>
+          <h2 id="githubTitle">Public work, activity, and repositories.</h2>
+        </div>
+        <div class="github-layout">
+          <article class="github-profile reveal">
+            <div>
+              <span>GitHub profile</span>
+              <h3>himanshu-pal419845</h3>
+              <p>Repositories, experiments, learning projects, and active software practice.</p>
+            </div>
+            <a class="button button-primary" href="https://github.com/himanshu-pal419845" target="_blank" rel="noreferrer">
+              <svg><use href="#icon-github"></use></svg>
+              Open GitHub
+            </a>
+          </article>
+          <div class="github-images reveal">
+            <img src="https://github-readme-stats.vercel.app/api?username=himanshu-pal419845&show_icons=true&theme=transparent&hide_border=true&title_color=00e5ff&icon_color=ffe45c&text_color=eaf7ff" alt="Himanshu Pal GitHub stats" loading="lazy">
+            <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshu-pal419845&layout=compact&theme=transparent&hide_border=true&title_color=00e5ff&text_color=eaf7ff" alt="Himanshu Pal top languages" loading="lazy">
+          </div>
+        </div>
+        <div class="contribution-panel reveal">
+          <img src="https://ghchart.rshah.org/00e5ff/himanshu-pal419845" alt="GitHub contribution graph for Himanshu Pal" loading="lazy">
+        </div>
+        <div class="repo-grid" id="repoGrid" aria-live="polite">
+          <article class="repo-card"><span>Loading</span><h3>Fetching repositories</h3><p>Public GitHub repositories will appear here when available.</p></article>
+        </div>
+      </section>
+
+      <section class="section blog" id="blog" aria-labelledby="blogTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Blog</p>
+          <h2 id="blogTitle">Notes from the learning lab.</h2>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card reveal"><span>AI</span><h3>How I am learning LLM application design</h3><p>A practical path from prompt experiments to product workflows.</p><a href="#contact">Discuss topic</a></article>
+          <article class="blog-card reveal"><span>Security</span><h3>Security habits every small web app needs</h3><p>Simple decisions that reduce risk before a project becomes complex.</p><a href="#contact">Discuss topic</a></article>
+          <article class="blog-card reveal"><span>Full stack</span><h3>Building fast portfolio projects without losing polish</h3><p>How structure, motion, and copy work together in modern web UI.</p><a href="#contact">Discuss topic</a></article>
+        </div>
+      </section>
+
+      <section class="section testimonials section-dark" id="testimonials" aria-labelledby="testimonialsTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Testimonials</p>
+          <h2 id="testimonialsTitle">What working with Himanshu should feel like.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal"><p>"Clear communication, fast iteration, and a strong focus on making the product feel modern."</p><span>Client feedback placeholder</span></article>
+          <article class="testimonial-card reveal"><p>"Security and user experience were considered together, which made the final idea stronger."</p><span>Client feedback placeholder</span></article>
+          <article class="testimonial-card reveal"><p>"The build direction was practical, polished, and easy to understand from the first preview."</p><span>Client feedback placeholder</span></article>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" aria-labelledby="faqTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">FAQ</p>
+          <h2 id="faqTitle">Quick answers before starting a project.</h2>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              What kind of projects can I hire Himanshu for?
+              <svg><use href="#icon-chevron"></use></svg>
+            </button>
+            <div class="faq-answer"><p>AI apps, portfolio sites, dashboards, web apps, Python automation, chatbot flows, API integrations, and security-focused product ideas.</p></div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              Is Himanshu available for freelance work?
+              <svg><use href="#icon-chevron"></use></svg>
+            </button>
+            <div class="faq-answer"><p>Yes. Use the contact form or email link to share your project goals, timeline, and preferred communication channel.</p></div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              What is Himanshu currently learning?
+              <svg><use href="#icon-chevron"></use></svg>
+            </button>
+            <div class="faq-answer"><p>Large Language Models, Generative AI, cybersecurity fundamentals, full stack development, and cloud deployment with Microsoft Azure.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact section-dark" id="contact" aria-labelledby="contactTitle">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contactTitle">Start a secure, intelligent build.</h2>
+        </div>
+        <div class="contact-layout">
+          <form class="contact-form reveal" id="contactForm">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <label for="projectType">Project type</label>
+            <select id="projectType" name="projectType">
+              <option>AI Application</option>
+              <option>Full Stack Website</option>
+              <option>Cybersecurity Solution</option>
+              <option>Python Automation</option>
+              <option>Other</option>
+            </select>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <button class="button button-primary" type="submit">
+              <svg><use href="#icon-send"></use></svg>
+              Send Message
+            </button>
+          </form>
+          <aside class="contact-panel reveal">
+            <div class="contact-row">
+              <svg><use href="#icon-mail"></use></svg>
+              <div>
+                <span>Email</span>
+                <a href="mailto:himanshupal19845@gmail.com">himanshupal19845@gmail.com</a>
+              </div>
+              <button class="icon-button" id="copyEmail" type="button" aria-label="Copy email">
+                <svg><use href="#icon-copy"></use></svg>
+              </button>
+            </div>
+            <div class="contact-row">
+              <svg><use href="#icon-map"></use></svg>
+              <div>
+                <span>Location</span>
+                <strong>Ghaziabad, India</strong>
+              </div>
+            </div>
+            <div class="contact-row">
+              <svg><use href="#icon-github"></use></svg>
+              <div>
+                <span>GitHub</span>
+                <a href="https://github.com/himanshu-pal419845" target="_blank" rel="noreferrer">github.com/himanshu-pal419845</a>
+              </div>
+            </div>
+            <div class="social-strip" aria-label="Contact social links">
+              <a href="https://github.com/himanshu-pal419845" target="_blank" rel="noreferrer" aria-label="GitHub"><svg><use href="#icon-github"></use></svg></a>
+              <a href="https://www.linkedin.com/in/himanshu-pal-22403339b/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg><use href="#icon-linkedin"></use></svg></a>
+              <a href="https://x.com/Skyparcyber" target="_blank" rel="noreferrer" aria-label="X"><svg><use href="#icon-x"></use></svg></a>
+            </div>
+            <div class="map-frame">
+              <iframe title="Ghaziabad, India map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Ghaziabad%2C%20India&output=embed"></iframe>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Himanshu Pal</strong>
+        <span>AI Engineer | Cybersecurity Specialist | Full Stack Developer | Freelancer</span>
+      </div>
+      <form class="newsletter" id="newsletterForm">
+        <label for="newsletterEmail">Newsletter</label>
+        <input id="newsletterEmail" type="email" placeholder="Email address" required>
+        <button class="icon-button" type="submit" aria-label="Join newsletter">
+          <svg><use href="#icon-arrow"></use></svg>
+        </button>
+      </form>
+      <p>(c) 2026 Himanshu Pal. All Rights Reserved. Built with Next.js-ready structure, React-style components, TypeScript-ready data, Tailwind-inspired tokens, and AI.</p>
+      <p class="visitor-count">Visitor count: <span id="visitorCount">1</span></p>
+    </footer>
+
+    <button class="back-to-top icon-button" id="backToTop" type="button" aria-label="Back to top">
+      <svg><use href="#icon-up"></use></svg>
+    </button>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
